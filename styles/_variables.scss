@@ -1,0 +1,6 @@
+// 포트폴리오 전역 SCSS 변수
+// next.config.ts 의 sassOptions.additionalData 에서 @use "@/styles/variables" as *; 로 주입 가능
+
+$breakpoint-mobile: 600px;
+$breakpoint-tablet: 1024px;
+$breakpoint-desktop: 1280px;
